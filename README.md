@@ -226,6 +226,7 @@ Restart-Service MSExchangeTransport
 
 * Questions, problems and ideas: [GitHub issues](https://github.com/it-world/Exchange_Dkim_Manager/issues). There is no claim to an answer or a fix.
 * Optional paid support by IT-world ITW GmbH: dkim-manager-support@it-world.eu.
+* There is no bug bounty program. Requests about bug bounties are not answered.
 
 ## License
 
