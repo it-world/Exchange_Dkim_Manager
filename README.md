@@ -98,6 +98,9 @@ All screenshots show sample data.
 
 * Writes the DKIM records straight into the Active Directory DNS, with an account of its own that the
   program can create and grant the rights.
+* gMSA wizard: the key rotation writes as a group managed service account, without a password in config.ini; one
+  forest, several forests with a trust (also selective authentication), customer forests without a trust are
+  recognized.
 
 <details>
 <summary>Active Directory DNS, DNS admin user</summary>
